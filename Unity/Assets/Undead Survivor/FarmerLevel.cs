@@ -20,6 +20,8 @@ public class FarmerLevel :MonoBehaviour
             _maxExp = _level * 50;
             //레벨이 오를 때마다 다음 목표 경험치가 오른다.
 
+            TimeController.PauseGame();
+
 
         }
 
