@@ -230,3 +230,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 50f832f4a8a551240be4cc605f43f4e5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  expChip: {fileID: 6927603995752912919, guid: c756c24ef3697134d93d1ed5c1f97fff, type: 3}
