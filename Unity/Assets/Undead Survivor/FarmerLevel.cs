@@ -37,6 +37,11 @@ public class FarmerLevel :MonoBehaviour
     
     
     }
+    public void LevelUp(int index)
+    {
+        levelUpPanel.SetActive(false);
+        TimeController.ResumeGame();
+    }
 
 
 
