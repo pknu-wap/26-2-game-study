@@ -12,7 +12,8 @@ public class TimeController
         Time.timeScale = 0f;
 
         //유니티의 흐름 속도를 0배속 정지 상태로 만듦.
-    
+      
+
     }
 
     public static void ResumeGame()

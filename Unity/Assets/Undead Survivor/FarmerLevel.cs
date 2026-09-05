@@ -1,3 +1,4 @@
+using System.Runtime.CompilerServices;
 using UnityEngine;
 
 public class FarmerLevel :MonoBehaviour
@@ -5,6 +6,7 @@ public class FarmerLevel :MonoBehaviour
     private int _currentExp;
     private int _level = 1;
     private int _maxExp = 50;
+    [SerializeField] private GameObject levelUpPanel;
 
     public void AddExp(int exp)
     {
@@ -22,10 +24,15 @@ public class FarmerLevel :MonoBehaviour
 
             TimeController.PauseGame();
 
+           
+            levelUpPanel.SetActive(true);
+
 
         }
 
          Debug.Log("레벨" + _level + "경험치" + _currentExp);
+
+        
     
     
     
