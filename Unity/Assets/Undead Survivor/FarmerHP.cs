@@ -5,16 +5,12 @@ public class FarmerHp : MonoBehaviour
     private const float MaxHp = 100f;
 
     private float _currentHp = MaxHp;
-    //ÇöÀç Ã¼·ÂÀ» ´ã´Â º¯¼ö¸¦ ¸¸µé°í ½ÃÀÛÇÒ ¶§ ÃÖ´ë Ã¼·ÂÀ¸·Î Ã¤¿öµĞ´Ù. (ÀÌ°Å´Â °íÁ¤ÀûÀÌÁö ¾ÊÀ½. const°¡ ¾ø±â ¶§¹®.)
 
     public void TakeDamage(float damage)
-        //³óºÎ°¡ ¸Â¾ÒÀ» ¶§ Àü¿ë ÇÔ¼ö.
-        //ÀûÀÌ³ª ´Ù¸¥ °ø°İÀÌ ³óºÎÀÇ TakeDamage¸¦ ºÒ·¯¼­ µ¥¹ÌÁö¸¦ Àü´ŞÇØÁÖ´Â ±¸Á¶.
     {
         _currentHp -= damage;
         // _currentHp = _currentHp - damage
-        Debug.Log("³óºÎÃ¼·Â" + _currentHp);
-        //È­¸é ÇÏ´Ü À¯´ÏÆ¼ ÄÜ¼Ö Ã¢¿¡ ÇöÀç ³²Àº Ã¼·ÂÀ» ¼ıÀÚ·Î Ãâ·ÂÇÑ´Ù.
+        Debug.Log("ë†ë¶€ ì²´ë ¥" + _currentHp);
     }
 
 

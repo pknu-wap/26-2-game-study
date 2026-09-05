@@ -201,7 +201,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 51113729}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 2142534389}
+        m_TargetAssemblyTypeName: FarmerLevel, Assembly-CSharp
+        m_MethodName: LevelUp
+        m_Mode: 3
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 2
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &51113729
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -240,63 +252,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 51113726}
   m_CullTransparentMesh: 1
---- !u!1001 &121252118
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 4979740564635046785, guid: c756c24ef3697134d93d1ed5c1f97fff, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -6.6396527
-      objectReference: {fileID: 0}
-    - target: {fileID: 4979740564635046785, guid: c756c24ef3697134d93d1ed5c1f97fff, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0.77880204
-      objectReference: {fileID: 0}
-    - target: {fileID: 4979740564635046785, guid: c756c24ef3697134d93d1ed5c1f97fff, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4979740564635046785, guid: c756c24ef3697134d93d1ed5c1f97fff, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 4979740564635046785, guid: c756c24ef3697134d93d1ed5c1f97fff, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4979740564635046785, guid: c756c24ef3697134d93d1ed5c1f97fff, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4979740564635046785, guid: c756c24ef3697134d93d1ed5c1f97fff, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4979740564635046785, guid: c756c24ef3697134d93d1ed5c1f97fff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4979740564635046785, guid: c756c24ef3697134d93d1ed5c1f97fff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4979740564635046785, guid: c756c24ef3697134d93d1ed5c1f97fff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6927603995752912919, guid: c756c24ef3697134d93d1ed5c1f97fff, type: 3}
-      propertyPath: m_Name
-      value: Exp 0 (2)
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: c756c24ef3697134d93d1ed5c1f97fff, type: 3}
 --- !u!1 &264190478
 GameObject:
   m_ObjectHideFlags: 0
@@ -895,7 +850,7 @@ Transform:
   m_GameObject: {fileID: 1107542131}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -0.03, y: 1.05, z: 0}
+  m_LocalPosition: {x: 0, y: 1.5, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1017,63 +972,6 @@ CapsuleCollider2D:
   m_Offset: {x: 0, y: 0}
   m_Size: {x: 0.3888889, y: 1}
   m_Direction: 0
---- !u!1001 &1124993189
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 4979740564635046785, guid: c756c24ef3697134d93d1ed5c1f97fff, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -5.8240085
-      objectReference: {fileID: 0}
-    - target: {fileID: 4979740564635046785, guid: c756c24ef3697134d93d1ed5c1f97fff, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 2.1716714
-      objectReference: {fileID: 0}
-    - target: {fileID: 4979740564635046785, guid: c756c24ef3697134d93d1ed5c1f97fff, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4979740564635046785, guid: c756c24ef3697134d93d1ed5c1f97fff, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 4979740564635046785, guid: c756c24ef3697134d93d1ed5c1f97fff, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4979740564635046785, guid: c756c24ef3697134d93d1ed5c1f97fff, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4979740564635046785, guid: c756c24ef3697134d93d1ed5c1f97fff, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4979740564635046785, guid: c756c24ef3697134d93d1ed5c1f97fff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4979740564635046785, guid: c756c24ef3697134d93d1ed5c1f97fff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4979740564635046785, guid: c756c24ef3697134d93d1ed5c1f97fff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6927603995752912919, guid: c756c24ef3697134d93d1ed5c1f97fff, type: 3}
-      propertyPath: m_Name
-      value: Exp 0 (1)
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: c756c24ef3697134d93d1ed5c1f97fff, type: 3}
 --- !u!1 &1261079398
 GameObject:
   m_ObjectHideFlags: 0
@@ -1367,7 +1265,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1402951964}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 2142534389}
+        m_TargetAssemblyTypeName: FarmerLevel, Assembly-CSharp
+        m_MethodName: LevelUp
+        m_Mode: 3
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 0
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1402951964
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1780,63 +1690,6 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0, y: 0}
---- !u!1001 &2021627120
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 4979740564635046785, guid: c756c24ef3697134d93d1ed5c1f97fff, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -7.3047166
-      objectReference: {fileID: 0}
-    - target: {fileID: 4979740564635046785, guid: c756c24ef3697134d93d1ed5c1f97fff, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 1.6320914
-      objectReference: {fileID: 0}
-    - target: {fileID: 4979740564635046785, guid: c756c24ef3697134d93d1ed5c1f97fff, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4979740564635046785, guid: c756c24ef3697134d93d1ed5c1f97fff, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 4979740564635046785, guid: c756c24ef3697134d93d1ed5c1f97fff, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4979740564635046785, guid: c756c24ef3697134d93d1ed5c1f97fff, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4979740564635046785, guid: c756c24ef3697134d93d1ed5c1f97fff, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4979740564635046785, guid: c756c24ef3697134d93d1ed5c1f97fff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4979740564635046785, guid: c756c24ef3697134d93d1ed5c1f97fff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4979740564635046785, guid: c756c24ef3697134d93d1ed5c1f97fff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6927603995752912919, guid: c756c24ef3697134d93d1ed5c1f97fff, type: 3}
-      propertyPath: m_Name
-      value: Exp 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: c756c24ef3697134d93d1ed5c1f97fff, type: 3}
 --- !u!1 &2090502407
 GameObject:
   m_ObjectHideFlags: 0
@@ -1919,7 +1772,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 2090502410}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 2142534389}
+        m_TargetAssemblyTypeName: FarmerLevel, Assembly-CSharp
+        m_MethodName: LevelUp
+        m_Mode: 3
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 1
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &2090502410
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2170,6 +2035,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 25c75d683083e4b41a3724ece7ebe547, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  levelUpPanel: {fileID: 1737548280}
 --- !u!114 &2142534390
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2239,7 +2105,7 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents:
-    - {fileID: 5951854076812223826, guid: cc51118444db2c54280f8ed6cc6664fd, type: 3}
+    - {fileID: 0}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -2254,6 +2120,3 @@ SceneRoots:
   - {fileID: 8216084992564410604}
   - {fileID: 1737548284}
   - {fileID: 1261079401}
-  - {fileID: 2021627120}
-  - {fileID: 1124993189}
-  - {fileID: 121252118}

@@ -12,15 +12,11 @@ public class FarmerLevel :MonoBehaviour
     {
         _currentExp += exp;
         while (_currentExp >= _maxExp)
-            // (<->) if : if´Â Á¶°ÇÀ» °Ë»çÇÏ°í µü 1¹ø¸¸ ½ÇÇàÇÑ µÚ¿¡ ³¡³¿.
-            //whileÀº Á¶°ÇÀÌ ÂüÀÎ µ¿¾È ³»¿ëÀ» °è¼Ó ¹Ýº¹ ½ÇÇàÇÔ.
 
         {
             _currentExp -= _maxExp;
             _level++;
-            //·¹º§À» 1Áõ°¡½ÃÅ²´Ù.
             _maxExp = _level * 50;
-            //·¹º§ÀÌ ¿À¸¦ ¶§¸¶´Ù ´ÙÀ½ ¸ñÇ¥ °æÇèÄ¡°¡ ¿À¸¥´Ù.
 
             TimeController.PauseGame();
 
@@ -30,7 +26,7 @@ public class FarmerLevel :MonoBehaviour
 
         }
 
-         Debug.Log("·¹º§" + _level + "°æÇèÄ¡" + _currentExp);
+         Debug.Log("ë ˆë²¨" + _level + "ê²½í—˜ì¹˜" + _currentExp);
 
         
     

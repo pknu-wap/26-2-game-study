@@ -6,19 +6,16 @@ public class EnemyHp : MonoBehaviour
 {
     private const float MaxHp = 100f;
     [SerializeField] private GameObject expChip;
-    //SerializeField : Á÷·ÄÈ­ ¼Ó¼º. (Á÷Á¢ Ç¥½ÃÇÏ°í ÀúÀåÇÑ´Ù.)
-    //ÀûÀÌ ¾²·¯Á³À» ¶§ ¶³¾îµå¸± °æÇèÄ¡ Ä¨ ÇÁ¸®ÆÕÀ» À¯´ÏÆ¼ ÀÎ½ºÆåÅÍ Ã¢¿¡¼­ µå·¡±×¾Ø µå·Ó(¸¶¿ì½º·Î ²ø¾î³ª´Ù°¡ ºóÄ­¿¡ ³ÖÀ½)À¸·Î ³ÖÀ» ¼ö ÀÖ´Â ½½·ÔÀ» ¸¸µç´Ù.
 
     private float _currentHp = MaxHp;
 
     public void TakeDamage(float damage)
     {
         _currentHp -= damage;
-        Debug.Log("Àû Ã¼·Â" + _currentHp);
+        Debug.Log("ì  ì²´ë ¥" + _currentHp);
         if (_currentHp <= 0f)
         {
             Instantiate(expChip, transform.position, transform.rotation);
-            //Instantiate (¹«¾ùÀ», ¾îµğ¿¡, ¾î¶² °¢µµ·Î) ½ºÆùÇÑ´Ù.
 
          
             Destroy(gameObject);
